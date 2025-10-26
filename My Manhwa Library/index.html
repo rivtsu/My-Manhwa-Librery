@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Manhwa Library</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="logo">
+        <a href="#">My Manhwa Library</a>
+      </div>
+      <div class="search-bar">
+        <input type="text" placeholder="Buscar manhwa..." />
+      </div>
+      <div class="buttons">
+        <button class="glass">Categorías</button>
+        <button class="glass">Perfil</button>
+      </div>
+    </div>
+    <div class="hero-wrapper">
+      <div class="hero">
+        <img src="encabezados/Blue Underwater Life Moodboard Facebook Cover.png" alt="Encabezado My Manhwa Library" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <h2>Tu rincón para descubrir manhwas con alma, encanto y emoción</h2>
+    </section>
+
+    <section class="recomendados">
+      <h2>Manhwas Recomendados</h2>
+
+    <div class="carrusel">
+  <button class="flecha izquierda" onclick="retroceder()">←</button>
+
+  <div class="carrusel-ventana">
+    <div class="manhwa-covers" id="carrusel">
+      <a href="En realidad es las lagrimas entre flores marchitas.htm.html" class="manhwa">
+        <img src="recomendados/descarga (9).jfif" alt="Forbidden Love" />
+        <div class="titulo">En realidad es las lágrimas entre flores marchitas</div>
+
+      
+     <a href="Operacion de amor verdadero.html.html" class="manhwa">
+  <img src="recomendados/descarga (8).jfif" alt="Operacion de amor verdadero" />
+  <div class="titulo">Operación de amor verdadero</div>
+</a>
+      <a href="como poner a mi esposo de mi lado.html.html" class="manhwa">
+        <img src="recomendados/descarga (7).jfif" alt="Feelings Hoesame" />
+        <div class="titulo">Cómo poner a mi esposo de mi lado</div>
+      </a>
+      <a href="El Anillo Roto.html.html" class="manhwa">
+        <img src="recomendados/descarga (10).jfif"Rebirth of the Villainess" />
+        <div class="titulo">El Anillo Roto</div>
+      </a>
+      <a href="Tras Adoptar Al Protagonista El Género Cambio.html.html" class="manhwa">
+        <img src="recomendados/1000284994.jpg" alt="My Secret Garden" />
+        <div class="titulo">"Cuando adopté al protagonista, el género cambió</div>
+      </a>
+    </div>
+  </div>
+
+  <button class="flecha derecha" onclick="avanzar()">→</button>
+</div>
+
+<section class="recien-llegadas">
+  <h2>RECIÉN LLEGADAS</h2>
+  <div class="manhwas-nuevos">
+    <a href="No Subestimes Al Esposo Conejo.html" class="manhwa-nuevo">
+      <img src="recien llegados/1.jpg"Manhwa 1" />
+      <p>No Subestimes Al Esposo Conejo</p>
+    </a>
+    <a href="Mi Sueño Es Tener Mi Propia Casa.html" class="manhwa-nuevo">
+      <img src="recien llegados/2.jfif" alt="Manhwa 2" />
+      <p>Mi Sueño Es Tener Mi Propia Casa</p>
+    </a>
+    <a href="Plaything.html" class="manhwa-nuevo">
+      <img src="recien llegados/3.jpeg" alt="Manhwa 3" />
+      <p>Plaything</p>
+    </a>
+    <a href="Lo Que Significa Ser Tu.html" class="manhwa-nuevo">
+      <img src="recien llegados/4.jfif" alt="Manhwa 4" />
+      <p>Lo Que Significa Ser Tu</p>
+    </a>
+    <a href="manhwa5.html" class="manhwa-nuevo">
+      <img src="recien llegados/5.jfif" alt="Manhwa 5" />
+      <p>Las Hermanas Ki</p>
+    </a>
+    <a href="Camino A Ver A Mi Madre.html" class="manhwa-nuevo">
+      <img src="recien llegados/6.jfif" alt="Manhwa 6" />
+      <p>Camino A Ver A Mi Madre</p>
+    </a>
+    <a href="Temporadas De Flores.html"" class="manhwa-nuevo">
+      <img src="recien llegados/7.jfif" alt="Manhwa 7" />
+      <p>Temporadas De Flores</p>
+    </a>
+  </div>
+</section>
+
+<section class="actualizadas">
+  <h2>ACTUALIZADAS</h2>
+  <div class="grid-actualizadas">
+    <a href="Teoria Del Amor Egoista.html" class="manhwa-actualizado">
+      <div class="genero">Drama</div>
+      <img src="actualizadas/1.jfif" alt="La flor que se tragó a la bestia" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Teoria Del Amor Egoista</p>
+      </div>
+    </a>
+    <a href="Matrimonio Contractual.html" class="manhwa-actualizado">
+      <div class="genero">Drama</div>
+      <img src="actualizadas/2.jfif" alt="Villains Are Destined to Die" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Matrimonio Contractual</p>
+      </div>
+    </a>
+    <a href="Marriage of Convenience.html" class="manhwa-actualizado">
+      <div class="genero">Romance</div>
+      <img src="actualizadas/3.jfif" alt="Marriage of Convenience" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Llora O Mejor Aun Suplica</p>
+      </div>
+    </a>
+    <a href="El Unico Final De La villana Es La Muerte.html" class="manhwa-actualizado">
+      <div class="genero">Histórico</div>
+      <img src="actualizadas/4.jfif" alt="Serena" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>El Unico Final De La villana Es La Muerte</p>
+      </div>
+    </a>
+    <a href="Serena.html" class="manhwa-actualizado">
+      <div class="genero">Fantasia</div>
+      <img src="actualizadas/5.jfif" alt="Baby Tyrant" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Serena</p>
+      </div>
+    </a>
+    <a href="Popular Romance Theory.html" class="manhwa-actualizado">
+      <div class="genero">Comedia</div>
+      <img src="actualizadas/6.jfif" alt="Popular Romance Theory" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Bebe Tirana</p>
+      </div>
+    </a>
+    <a href="Complejo De Amigos.html" class="manhwa-actualizado">
+      <div class="genero">Juvenil</div>
+      <img src="actualizadas/7.jfif" alt="Mi hermana codicia a mi prometido" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Complejo De Amigos</p>
+      </div>
+    </a>
+    <a href="Memorias De Una Buja.html" class="manhwa-actualizado">
+      <div class="genero">Drama</div>
+      <img src="actualizadas/8.jfif" alt="El Anillo Roto" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Memorias De Una Buja</p>
+      </div>
+    </a>
+    <a href="Señorita Pendleton.html" class="manhwa-actualizado">
+      <div class="genero">Regencia</div>
+      <img src="actualizadas/9.jfif" alt="Cómo poner a mi esposo de mi lado" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Señorita Pendleton</p>
+      </div>
+    </a>
+    <a href="Tras Adoptar Al Protagonista.html" class="manhwa-actualizado">
+      <div class="genero">Fantasia</div>
+      <img src="actualizadas/10.jfif" alt="Tras Adoptar Al Protagonista" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>No Confies En La Protagonista</p>
+      </div>
+    </a>
+    <a href="Para Mi Amor Abandonado.html" class="manhwa-actualizado">
+      <div class="genero">Romance</div>
+      <img src="actualizadas/11.jfif" alt="No Subestimes Al Esposo Conejo" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>Para Mi Amor Abandonado</p>
+      </div>
+    </a>
+    <a href="El Secuestro Y Matrimonio De La Emperatriz Que Regreso En El Tiempo.html" class="manhwa-actualizado">
+      <div class="genero">Slice of Life</div>
+      <img src="actualizadas/12.jpeg" alt="Mi Sueño Es Tener Mi Propia Casa" />
+      <div class="info-actualizada">
+        <span class="nuevo-ep">Nuevo Ep</span>
+        <p>El Secuestro Y Matrimonio De La Emperatriz Que Regreso En El Tiempo</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+ <footer class="footer-principal">
+  <div class="footer-superior">
+    <div class="footer-identidad">
+      <img src="encabezados/conejito lector.png" alt="Ilustración lectores" />
+      <div class="marca">
+        <h1>My Manhwa Library</h1>
+        <p class="slogan">Tu rincón para descubrir narrativas con alma, encanto y emoción.</p>
+      </div>
+    </div>
+
+    <div class="footer-enlaces">
+      <div class="bloque">
+        <h3>Comunidad</h3>
+        <ul>
+          <li><a href="#">Foro de lectores</a></li>
+          <li><a href="#">Reseñas y opiniones</a></li>
+          <li><a href="#">Eventos especiales</a></li>
+          <li><a href="#">Sorteos y dinámicas</a></li>
+        </ul>
+      </div>
+      <div class="bloque">
+        <h3>Contacto</h3>
+        <p>¿Tienes preguntas, sugerencias o propuestas?</p>
+        <p><strong>📧 contacto@vinetasqueenamoran.com</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-final">
+    <p>© 2025 Viñetas que Enamoran. Todos los derechos reservados.</p>
+    <p><a href="#">Política de Privacidad</a> | <a href="#">Términos de Uso</a></p>
+  </div>
+</footer>
+
+
+  <script>
+    const carrusel = document.getElementById("carrusel");
+    const manhwas = carrusel.querySelectorAll(".manhwa");
+    let posicion = 0;
+
+    function actualizarFoco() {
+      manhwas.forEach((item, index) => {
+        item.classList.remove("activo", "opaco");
+        if (index === posicion + 1) {
+          item.classList.add("activo");
+        } else {
+          item.classList.add("opaco");
+        }
+      });
+    }
+
+    function avanzar() {
+      if (posicion < manhwas.length - 3) {
+        posicion++;
+        carrusel.style.transform = `translateX(-${posicion * 570}px)`; // 540 + 30
+        actualizarFoco();
+      }
+    }
+
+    function retroceder() {
+      if (posicion > 0) {
+        posicion--;
+        carrusel.style.transform = `translateX(-${posicion * 570}px)`; // 540 + 30
+        actualizarFoco();
+      }
+    }
+
+    actualizarFoco();
+  </script>
+</body>
+</html>
